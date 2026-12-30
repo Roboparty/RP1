@@ -157,7 +157,7 @@ Meet the community, share your work, and connect with RoboParty.
 
 <p align="center">
   <a href="https://roboparty.com"><img src="https://img.shields.io/badge/Website-RoboParty-2563EB?style=flat-square&labelColor=6B7280" alt="Website: RoboParty" height="24"></a>
-  <a href="https://qm.qq.com/q/546376843"><img src="https://img.shields.io/badge/QQ-546376843-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ group 546376843" height="24"></a>
+  <a href="https://qun.qq.com/universal-share/share?ac=1&authKey=8YRVX3uPQ4Htr6D6NNXQy8OiePSY4xvJ6T%2Fi%2F6w1uV%2BkRw%2B2EEcXCCOyxrV0qBPZ&busi_data=eyJncm91cENvZGUiOiI2Nzc0Njk2ODkiLCJ0b2tlbiI6Im5wNGtnU2pMSU41Y3hCYjByMTI3WUYzS01iUXBkcDd2cC9xenpZN3hKeUhXMVZkUkNEOHZXTnYwT09HTmRmcTMiLCJ1aW4iOiIyMzcwMjc5NTE0In0%3D&data=U7-JbcaBJXthZ3S_txT5icLtQ_rwJsA_7WUqBeJdXR4UB_d2fddBBDjJge6eQWyOfBisLn44sSdBdi1KKageSA&svctype=4&tempid=h5_group_info"><img src="https://img.shields.io/badge/QQ-677469689-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ group 677469689" height="24"></a>
   <a href="assets/wechat.png"><img src="https://img.shields.io/badge/WeChat-RP1-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat: RP1 community QR code" height="24"></a>
   <a href="https://x.com/RoboParty_DEV"><img src="https://img.shields.io/badge/X-%40RoboParty_DEV-181818?style=flat-square&logo=x&logoColor=white" alt="X: @RoboParty_DEV" height="24"></a>
   <a href="https://discord.gg/V35Se8bNd"><img src="https://img.shields.io/badge/Discord-roboparty-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: roboparty" height="24"></a>
